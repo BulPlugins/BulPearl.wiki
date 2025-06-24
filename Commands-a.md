@@ -1,11 +1,11 @@
-<img id="commands" src="https://img.shields.io/badge/Commands-50C878?style=for-the-badge" alt="Commands" style="pointer-events: none;">
+<img id="commands" src="https://img.shields.io/badge/Commands-3AB5B5?style=for-the-badge" alt="Commands" style="pointer-events: none;">
 
 | Command                         | Description                                                       | Permission |
 |---------------------------------|-------------------------------------------------------------------|----------------
 | bulpearl craft | Open a inventory that allows the creation of a craft for EnderPearl            | bulpearl.admin |
 | bulpearl reload | Reload the configuration file            | bulpearl.admin |
 
-<img id="permissions" src="https://img.shields.io/badge/Permissions-50C878?style=for-the-badge" alt="Permissions" style="pointer-events: none;">
+<img id="permissions" src="https://img.shields.io/badge/Permissions-3AB5B5?style=for-the-badge" alt="Permissions" style="pointer-events: none;">
 
 |Permission | Description |
 |----|----|
