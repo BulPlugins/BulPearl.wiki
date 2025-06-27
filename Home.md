@@ -8,6 +8,7 @@ BulPearl is a Minecraft plugin that modifies the behavior of the EnderPearl. Com
 * Allow to use EnderPearl in creative (for Minecraft version 1.8.8)
 * Prevent player in creative mode from dying when using ender pearl (For version 1.9 or higher)
 * Set a cooldown after using an EnderPearl
+* Permission based cooldown (bulpearl.cd.X <-- replace X by a value from 1 to 600 (second))
 * Dsiplay a visual of the cooldown in the action bar
 * Display a visual of the Cooldown in inventory. (for Minecraft version 1.14 or higher)
 * Disable the cooldown only in specific worlds
